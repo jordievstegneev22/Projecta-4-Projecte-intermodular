@@ -61,17 +61,17 @@ La instal·lació és molt senzilla: Cockpit és als repositoris oficials d'Ubun
 
 Amb `ss -tln` es veu una línia `*:9090` en estat `LISTEN`. Vol dir que Cockpit està esperant connexions.
 
-![Port 9090 escoltant](03-port-9090-escoltant.jpg)
+![Port 9090 escoltant](img/03-port-9090-escoltant.jpg)
 
 ### 3.3 Configurar la xarxa host-only
 
 Per entrar des del navegador del Mac (l'amfitrió) cal una targeta de xarxa **només amfitrió**. Amb la màquina apagada, a VirtualBox: **Configuració → Xarxa → Adaptador 3 → Habilitar → Connectar a: Xarxa només amfitrió (HostNetwork)**.
 
-![Adaptador host-only a VirtualBox](01-adaptador-host-only.jpg)
+![Adaptador host-only a VirtualBox](img/01-adaptador-host-only.jpg)
 
 En tornar a engegar la màquina, amb `ip -br a` es veu la nova interfície `enp0s10` amb la IP **192.168.56.3**.
 
-![IP host-only](02-ip-host-only.jpg)
+![IP host-only](img/02-ip-host-only.jpg)
 
 ---
 
@@ -81,13 +81,13 @@ En tornar a engegar la màquina, amb `ip -br a` es veu la nova interfície `enp0
 
 Primer he comprovat que funcionava des del Firefox de la màquina virtual, a `https://localhost:9090`. El navegador avisa que el certificat no és de confiança (és autosignat) i cal acceptar el risc. Després s'entra amb l'usuari `jordi`.
 
-![Cockpit en local](04-cockpit-acces-local.jpg)
+![Cockpit en local](img/04-cockpit-acces-local.jpg)
 
 ### 4.2 Accés des del PC amfitrió (Mac)
 
 Des del Safari del Mac he entrat a **`https://192.168.56.3:9090`**. A la barra d'adreces es veu "No seguro — 192.168.56.3" per culpa del certificat autosignat. Després d'acceptar l'avís i iniciar sessió, apareix la **Visió global** del servidor.
 
-![Cockpit des del Mac](05-cockpit-des-del-mac.jpg)
+![Cockpit des del Mac](img/05-cockpit-des-del-mac.jpg)
 
 ---
 
@@ -112,19 +112,19 @@ El menú de l'esquerra té aquests apartats:
 
 Mostra tots els serveis i el seu estat (en execució, aturat, ha fallat). Des d'aquí es poden iniciar, aturar o reiniciar.
 
-![Serveis](06-cockpit-serveis.jpg)
+![Serveis](img/06-cockpit-serveis.jpg)
 
 ### 5.2 Registres
 
 Mostra els logs del sistema ordenats per data. És el mateix que `journalctl`, però en format gràfic.
 
-![Registres](07-cockpit-registres.jpg)
+![Registres](img/07-cockpit-registres.jpg)
 
 ### 5.3 Terminal web
 
 Un terminal complet dins del navegador, per executar comandes sense obrir una connexió SSH.
 
-![Terminal](08-cockpit-terminal.jpg)
+![Terminal](img/08-cockpit-terminal.jpg)
 
 ---
 
@@ -141,7 +141,7 @@ Totes les proves s'han fet **des del Safari del Mac**, després d'habilitar l'ac
 
 En prémer **Crear**, l'usuari surt a la llista amb l'ID **1001** i el seu grup propi `prova`.
 
-![Usuari prova creat](09-usuari-prova-creat.jpg)
+![Usuari prova creat](img/09-usuari-prova-creat.jpg)
 
 Equivalent per terminal: `sudo adduser prova`
 
@@ -149,7 +149,7 @@ Equivalent per terminal: `sudo adduser prova`
 
 **Comptes → Crear nou grup**, amb el nom `suport`. El grup apareix a la llista amb l'ID **1003** i 0 usuaris.
 
-![Grup suport creat](10-grup-suport-creat.jpg)
+![Grup suport creat](img/10-grup-suport-creat.jpg)
 
 Equivalent per terminal: `sudo groupadd suport`
 
@@ -157,7 +157,7 @@ Equivalent per terminal: `sudo groupadd suport`
 
 Clic a l'usuari **prova → Establir contrasenya**. S'escriu la contrasenya nova dues vegades i es prem **Establir contrasenya**. Cockpit avisa si la contrasenya és feble.
 
-![Canviar contrasenya](11-canviar-contrasenya.jpg)
+![Canviar contrasenya](img/11-canviar-contrasenya.jpg)
 
 Equivalent per terminal: `sudo passwd prova`
 
@@ -173,7 +173,7 @@ Equivalent per terminal: `sudo passwd prova`
 | No es podien crear usuaris ni grups | Cockpit comença en mode d'accés limitat. S'ha resolt amb **"Habilitar l'accés administratiu"**. |
 | Cockpit mostra "1 servei ha fallat" (`NetworkManager-wait-online`) | La segona targeta (`enp0s9`, xarxa interna) no té configuració, i el servei que espera que totes les xarxes estiguin llestes falla. No afecta Cockpit ni la connexió a Internet. També es veu amb `journalctl -p err -b`. |
 
-![Errors a journalctl](12-journalctl-errors.jpg)
+![Errors a journalctl](img/12-journalctl-errors.jpg)
 
 ---
 
