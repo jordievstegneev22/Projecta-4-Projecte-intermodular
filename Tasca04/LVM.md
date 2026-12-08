@@ -1,5 +1,29 @@
 # Tasca 4: Gestió emmagatzematge redundant amb LVM
 
+## Índex
+
+1. [Presentació](#1-presentació)
+2. [Conceptes bàsics de LVM](#2-conceptes-bàsics-de-lvm)
+3. [Preparació](#3-preparació)
+4. [Configuració inicial](#4-configuració-inicial)
+   - [Crear els volums físics (PV)](#41-crear-els-volums-físics-pv)
+   - [Crear el grup de volums (VG)](#42-crear-el-grup-de-volums-vg)
+   - [Crear el volum lògic (LV)](#43-crear-el-volum-lògic-lv)
+5. [Muntatge automàtic amb /etc/fstab](#5-muntatge-automàtic-amb-etcfstab)
+6. [Alta disponibilitat: volum en mirall](#6-alta-disponibilitat-volum-en-mirall)
+7. [Instantànies (snapshots)](#7-instantànies-snapshots)
+   - [Afegir dos discos nous](#71-afegir-dos-discos-nous)
+   - [Crear el volum de dades](#72-crear-el-volum-de-dades)
+   - [Afegir fitxers de prova](#73-afegir-fitxers-de-prova)
+   - [Crear el snapshot](#74-crear-el-snapshot)
+8. [Simular un desastre i restaurar](#8-simular-un-desastre-i-restaurar)
+   - [Esborrar les dades](#81-esborrar-les-dades)
+   - [Restaurar des del snapshot](#82-restaurar-des-del-snapshot)
+9. [Escalabilitat: ampliar el volum](#9-escalabilitat-ampliar-el-volum)
+10. [Problemes trobats i solucions](#10-problemes-trobats-i-solucions)
+11. [Conclusió per al client](#11-conclusió-per-al-client)
+
+
 ## 1. Presentació
 
 Som tècnics de la consultora **EverPia**. Un **bufet d'advocats** ens ha contractat perquè treballa amb dades molt sensibles i el seu sistema d'emmagatzematge actual pot fallar i perdre informació.

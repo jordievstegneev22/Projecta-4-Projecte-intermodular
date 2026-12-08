@@ -1,5 +1,18 @@
 # Tasca 2: Solucions
 
+## Índex
+
+1. [Part 1: Bones pràctiques en commits](#part-1-bones-pràctiques-en-commits)
+2. [Part 2: L'historial del repositori](#part-2-lhistorial-del-repositori)
+3. [Part 3: Recuperar el working directory](#part-3-recuperar-el-working-directory)
+4. [Part 4: Recuperar commits anteriors](#part-4-recuperar-commits-anteriors)
+   - [Els tres commits nous](#els-tres-commits-nous)
+   - [Revert](#revert)
+   - [Explorar un commit anterior](#explorar-un-commit-anterior)
+   - [Reset](#reset)
+5. [Conclusió](#conclusió)
+
+
 ## Part 1: Bones pràctiques en commits
 
 Un **commit** és com una "foto" del projecte en un moment concret. Cada vegada que fem un commit, Git guarda com estan els fitxers i hi afegeix un missatge que explica què hem canviat. Així després podem veure l'historial i tornar enrere si cal.

@@ -1,5 +1,18 @@
 # Guia gestió d'espais d'emmagatzematge a Windows
 
+## Índex
+
+1. [Introducció](#introducció)
+2. [Conceptes bàsics](#conceptes-bàsics)
+3. [Exemple pràctic sobre VM](#exemple-pràctic-sobre-vm)
+   - [Creació del grup d'emmagatzematge](#creació-del-grup-demmagatzematge)
+   - [Creació d'un espai d'emmagatzematge simple](#creació-dun-espai-demmagatzematge-simple)
+   - [Creació d'un espai d'emmagatzematge mirall doble](#creació-dun-espai-demmagatzematge-mirall-doble)
+   - [Espai d'emmagatzematge amb paritat](#espai-demmagatzematge-amb-paritat)
+   - [Espai d'emmagatzematge mirall triple](#espai-demmagatzematge-mirall-triple)
+4. [Enllaços d'interès](#enllaços-dinterès)
+
+
 ## Introducció
 
 Els espais d'emmagatzematge van aparèixer a partir de Windows 8 i Windows Server 2012, i permeten crear volums virtuals amb redundància i tolerància a fallades. Aquests espais d'emmagatzematge poden ser configurats amb diferents nivells de redundància i són molt més flexibles que els sistemes RAID tradicionals, ja que per exemple, permeten anar afegint emmagzetmatge addicional a mesura que les necessitats de l'organització creixen.

@@ -1,5 +1,22 @@
 # DRP: Pla de còpies
 
+## Índex
+
+1. [Enunciat](#enunciat)
+   - [Introducció al cas](#introducció-al-cas)
+   - [Realització pràctica](#realització-pràctica)
+2. [Fase 1: Treball individual](#fase-1-treball-individual)
+   - [Què copiar? (Priorització)](#1-què-copiar-priorització)
+   - [Periodicitat i tipus de còpia](#2-periodicitat-i-tipus-de-còpia)
+   - [Mitjans i ubicació](#3-mitjans-i-ubicació)
+3. [Fase 2: Proposta unificada](#fase-2-proposta-unificada)
+4. [Proposta final](#proposta-final)
+   - [Dades objecte de la còpia](#dades-objecte-de-la-còpia)
+   - [Cronograma setmanal](#cronograma-setmanal)
+   - [Elecció dels mitjans i ubicació (Regla 3-2-1)](#elecció-dels-mitjans-i-ubicació-regla-3-2-1)
+   - [Estratègia de recuperació (Comptabilitat/Clients)](#estratègia-de-recuperació-comptabilitatclients)
+5. [Materials i recursos](#materials-i-recursos)
+
 ## Enunciat
 
 ### Introducció al cas

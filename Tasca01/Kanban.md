@@ -4,6 +4,21 @@
 
 **Enllaç al Kanban (Planner):** [Kanban Projecte 4 - EverPia](https://planner.cloud.microsoft/ui/web/plan/kW8Ct2mIqky2bRyh_KPKq5YAE1Zq/view/board?tid=c7b5981a-7820-4ac8-ae65-03515ea81317)
 
+## Índex
+
+- [Com funciona el Kanban](#com-funciona-el-kanban)
+- [1. Relació de tasques del backlog](#1-relació-de-tasques-del-backlog)
+- [2. Estat del Kanban](#2-estat-del-kanban)
+  - [Setmana 1 (divendres 13/11/2026)](#setmana-1-divendres-13112026)
+  - [Setmana 2 (divendres 20/11/2026)](#setmana-2-divendres-20112026)
+  - [Setmana 3 (divendres 27/11/2026)](#setmana-3-divendres-27112026)
+  - [Estat final del projecte (DD/MM/AAAA)](#estat-final-del-projecte-ddmmaaaa)
+- [3. Gràfics de resum del projecte](#3-gràfics-de-resum-del-projecte)
+  - [Estat de les tasques](#estat-de-les-tasques)
+  - [Tasques per membre](#tasques-per-membre)
+  - [Prioritat de les tasques](#prioritat-de-les-tasques)
+
+
 ## Com funciona el Kanban
 
 | Columna | Què hi posem |
