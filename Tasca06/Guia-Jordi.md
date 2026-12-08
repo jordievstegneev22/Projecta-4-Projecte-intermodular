@@ -4,7 +4,7 @@ Alumne: Jordi Evstegneev
 
 Mòdul: SOX · NF1 · UD5 Administració avançada
 
-> Enunciat i materials: <https://github.com/SMX-SOX/Materials/tree/main/NF1_SOX_Linux/UD5-Administració_Avançada>
+> Enunciat original: <https://github.com/SMX-SOX/activitats/blob/main/nf1-Linux/UD5/AA1-gestors_web.md>
 
 ## Índex
 
