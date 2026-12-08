@@ -84,7 +84,7 @@ sudo sh webmin-setup-repo.sh
 
 L'script descarrega i instal·la la clau del repositori, afegeix el repositori estable i n'actualitza les metadades. Al final indica com instal·lar Webmin.
 
-![Script del repositori de Webmin i Cockpit obert al navegador](01-repositorio-webmin.jpg)
+![Script del repositori de Webmin i Cockpit obert al navegador](img/01-repositorio-webmin.jpg)
 
 Després s'instal·la Webmin:
 
@@ -94,7 +94,7 @@ sudo apt install --install-recommends webmin
 
 S'instal·la la versió **2.680** amb totes les dependències de Perl que necessita.
 
-![Instal·lació de Webmin 2.680](02-instalacion-webmin.jpg)
+![Instal·lació de Webmin 2.680](img/02-instalacion-webmin.jpg)
 
 S'hi accedeix des del navegador a `https://localhost:10000`.
 
@@ -112,7 +112,7 @@ lscpu
 
 Es veu que l'arquitectura és **aarch64** (ARM de 64 bits), que hi ha **4 CPU** (0-3) i que el fabricant és **Apple**, perquè la màquina virtual s'executa en un Mac.
 
-![Sortida de lscpu](03-lscpu.jpg)
+![Sortida de lscpu](img/03-lscpu.jpg)
 
 ### lshw -short
 
@@ -124,7 +124,7 @@ sudo lshw -short
 
 Es veu la memòria (4 GiB de memòria del sistema), el disc `/dev/sda` de 26 GB amb les particions `sda1` (FAT, EFI) i `sda2` (EXT4), i les dues targetes de xarxa: **`enp0s8`** i **`enp0s9`**.
 
-![Sortida de lshw -short](04-lshw.jpg)
+![Sortida de lshw -short](img/04-lshw.jpg)
 
 ### Altres ordres útils
 
@@ -154,7 +154,7 @@ htop
 
 Es veuen els 4 nuclis (0-3), la memòria (1,96G de 3,30G) i la swap (301M de 3,80G).
 
-![htop](08-htop.jpg)
+![htop](img/08-htop.jpg)
 
 ### free, df i ss
 
@@ -166,7 +166,7 @@ free -h && df -h && ss -tln
 - `df -h`: espai dels discos. La partició `/dev/sda2` (`/`) té 24G i n'està ocupat el 50%.
 - `ss -tln`: ports TCP que estan escoltant. Es veuen el **9090** (Cockpit), el **10000** (Webmin) i el **25** només a `127.0.0.1` (Postfix, correu local).
 
-![free, df i ss](07-free-df-ss.jpg)
+![free, df i ss](img/07-free-df-ss.jpg)
 
 ### glances
 
@@ -176,7 +176,7 @@ free -h && df -h && ss -tln
 glances
 ```
 
-![glances](06-glances.jpg)
+![glances](img/06-glances.jpg)
 
 ### btop
 
@@ -186,7 +186,7 @@ Semblant a `htop` però més visual, amb gràfics. Es veu la CPU per nucli, la m
 btop
 ```
 
-![btop](05-btop.jpg)
+![btop](img/05-btop.jpg)
 
 ---
 
@@ -224,7 +224,7 @@ journalctl -p err -b -n 25 --no-pager
 
 Hi surt l'error **Failed to start NetworkManager-wait-online.service** (vegeu l'apartat [Incidències](#9-incidències)).
 
-![Errors amb journalctl](09-journalctl-errores.jpg)
+![Errors amb journalctl](img/09-journalctl-errores.jpg)
 
 ### Logwatch
 
@@ -237,7 +237,7 @@ sudo logwatch --range today
 
 Al resum es veuen, per exemple, l'arrencada de Webmin, les ordres executades amb `sudo` (`apt`, `lshw`, `sh`, `logwatch`) i l'espai dels discos.
 
-![Resum de Logwatch](10-logwatch.jpg)
+![Resum de Logwatch](img/10-logwatch.jpg)
 
 ---
 
@@ -247,7 +247,7 @@ Al resum es veuen, per exemple, l'arrencada de Webmin, les ordres executades amb
 
 En entrar a `https://localhost:10000` es veu el **Dashboard** amb l'ús de CPU, memòria, memòria virtual i disc. També es veu el nom de l'equip (`jordi`), el sistema (**Ubuntu Linux 26.04.1**), la versió de **Webmin (2.680)**, el nucli (Linux 7.0.0-44-generic on aarch64) i que hi ha **224 actualitzacions** pendents, **16** de les quals són de seguretat.
 
-![Panell de Webmin](11-webmin-panel.jpg)
+![Panell de Webmin](img/11-webmin-panel.jpg)
 
 ### Servers
 
@@ -255,13 +255,13 @@ Al menú **Servers** apareixen els mòduls dels serveis instal·lats: Kea DHCP S
 
 Com a exemple s'obre **Postfix Mail Server** (versió 3.10.6), perquè SSH no està instal·lat a la màquina. Des d'aquí es pot configurar tot Postfix amb icones (opcions generals, àlies, cua de correu, etc.) i també aturar-lo amb **Stop Postfix**.
 
-![Webmin: Servers > Postfix](12-webmin-servers-postfix.jpg)
+![Webmin: Servers > Postfix](img/12-webmin-servers-postfix.jpg)
 
 ### Un-used Modules
 
 A **Un-used Modules** hi ha els mòduls de programes que Webmin coneix però que no estan instal·lats al sistema, com Apache Webserver, BIND DNS Server, DHCP Server, Dovecot, Fail2Ban o FirewallD. Si s'instal·la algun d'aquests programes, el mòdul passa a la seva categoria.
 
-![Webmin: Un-used Modules](13-webmin-unused-modules.jpg)
+![Webmin: Un-used Modules](img/13-webmin-unused-modules.jpg)
 
 ---
 
@@ -273,25 +273,25 @@ En entrar a `https://localhost:9090` amb l'usuari del sistema es veu la **Visió
 
 La sessió està en **Acceso limitado**. Per fer canvis d'administrador cal prémer **Habilitar el acceso administrativo**.
 
-![Cockpit: visió global](14-cockpit-vision-global.jpg)
+![Cockpit: visió global](img/14-cockpit-vision-global.jpg)
 
 ### Serveis
 
 A **Servicios** surten tots els serveis de systemd i el seu estat. El primer és **NetworkManager-wait-online**, marcat en vermell amb **Falló al iniciar**.
 
-![Cockpit: serveis](15-cockpit-servicios.jpg)
+![Cockpit: serveis](img/15-cockpit-servicios.jpg)
 
 ### Registres
 
 A **Registros** es veuen els mateixos errors que amb `journalctl -p err -b`, però en format gràfic i amb filtres.
 
-![Cockpit: registres](16-cockpit-registros.jpg)
+![Cockpit: registres](img/16-cockpit-registros.jpg)
 
 ### Terminal
 
 Cockpit porta una **Terminal** dins del navegador. Permet executar ordres al servidor sense obrir cap altre programa.
 
-![Cockpit: terminal](17-cockpit-terminal.jpg)
+![Cockpit: terminal](img/17-cockpit-terminal.jpg)
 
 ---
 
