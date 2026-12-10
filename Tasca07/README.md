@@ -123,3 +123,8 @@ Aquest dossier estarà en format **Markdown** i es trobarà a la carpeta corresp
 - Material propi del mòdul. [NF1.UD5. Administració avançada](https://github.com/SMX-SOX/Materials/blob/main/NF1_SOX_Linux/UD5-Administraci%C3%B3_Avan%C3%A7ada/README.md)
 
 - Arsys. [Cron jobs: una Guía Completa](https://www.arsys.es/blog/cron-jobs-una-guia-completa/)
+
+
+## Lliurament
+
+- [Guia de monitorització de servidors Linux](Guia-Monitoritzacio.md)
