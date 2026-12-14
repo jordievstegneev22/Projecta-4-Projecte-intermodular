@@ -42,7 +42,7 @@ Treball individual de **Jordi Evstegneev**.
 
 **"Una llamada desde 2040"**: vídeo vertical (9:16) de 57 segons, en castellà, amb els logos del concurs i dels organitzadors.
 
-- ▶️ [Veure el vídeo a Google Drive](ENGANXA_AQUI_L_ENLLAÇ_DE_DRIVE)
+- ▶️ [Veure el vídeo a Google Drive](https://drive.google.com/drive/folders/1akHdX5ju10Wi17hmBzRY1HxduPKLaSr3?usp=sharing)
 - [Guió i storyboard](guio-storyboard.md)
 
 ### 3. Projecte de millora: Projecte MIRA
