@@ -59,5 +59,9 @@ Tasca08/
 ├── anunci-grafic.png
 ├── anunci-grafic.pdf
 ├── guio-storyboard.md
-└── projecte-millora.md
+├── projecte-millora.md
+├── storyboard/
+│   └── escena01.jpg ... escena10.jpg   (9 imatges)
+└── img/
+    └── prototip-marca-mira.png
 ```
